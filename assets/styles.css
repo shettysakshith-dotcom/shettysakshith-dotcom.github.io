@@ -109,7 +109,7 @@ h1 span{display:block}
 .role:first-of-type{border-top:0;padding-top:0}
 .role-side{position:sticky;top:110px;align-self:start}
 .logo-box{display:flex;align-items:center;width:200px;height:72px;padding:0 var(--s5);background:#fbf8f1;border:1px solid var(--grid)}
-.logo-box img{height:36px;width:auto;max-width:100%}
+.logo-box img{display:block;height:36px;width:100%;object-fit:contain;object-position:left center}
 .logo-word{flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;background:var(--ink);border-color:var(--ink)}
 .logo-word > span{font:700 1.25rem/1 var(--f-display);letter-spacing:-.02em;color:var(--paper)}
 .logo-word small{font:500 .6875rem/1 var(--f-mono);letter-spacing:.04em;color:var(--night-ink)}
